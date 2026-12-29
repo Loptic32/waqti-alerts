@@ -1,0 +1,14 @@
+{
+  "name": "waqti-alerts",
+  "private": true,
+  "type": "module",
+  "scripts": { "deploy": "wrangler deploy" },
+  "devDependencies": { "wrangler": "^4.0.0" },
+  "cloudflare": {
+    "bindings": {
+      "DB": { "description": "مكان أوقات التنبيهات. خله مثل ما هو" },
+      "ORIGINS": { "description": "عنوان وقتي. خله مثل ما هو" },
+      "MAX": { "description": "أكثر عدد أجهزة. خله مثل ما هو" }
+    }
+  }
+}

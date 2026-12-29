@@ -1,0 +1,11 @@
+{
+  // كل القيم هني عامة، ما فيها سر. رقم القاعدة يتبدل بروحه وقت النشر
+  "name": "waqti-alerts",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "observability": { "enabled": false },
+  "triggers": { "crons": ["* * * * *"] },
+  "d1_databases": [{ "binding": "DB", "database_name": "waqti-alerts", "database_id": "ff343b29-3e58-480c-bd8e-3fa8db8147d7" }],
+  "vars": { "ORIGINS": "https://loptic32.github.io", "MAX": "20" }
+}
